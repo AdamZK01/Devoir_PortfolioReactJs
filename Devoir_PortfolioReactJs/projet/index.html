@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Carnet Gourmand — Pâtes crémeuses au citron</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- En-tête du site -->
+    <header class="site-header">
+        <div class="container header-content">
+            <span class="logo">🍲</span>
+            <div>
+                <p class="site-title">Le Carnet Gourmand</p>
+                <p class="site-subtitle">Avis des lecteurs</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenu principal : recette à gauche, commentaires à droite -->
+    <main class="container layout">
+
+        <!-- Carte recette -->
+        <section class="card">
+            <h1>Pâtes crémeuses au citron</h1>
+            <p class="intro">Laissez votre avis sur cette recette grâce au formulaire ci-contre.</p>
+
+            <div class="recipe">
+                <h2>Ingrédients</h2>
+                <ul>
+                    <li>Pâtes</li>
+                    <li>Crème</li>
+                    <li>Citron</li>
+                    <li>Parmesan</li>
+                </ul>
+
+                <h2>Préparation</h2>
+                <ol>
+                    <li>Cuire les pâtes.</li>
+                    <li>Mélanger la crème et le citron.</li>
+                    <li>Ajouter le parmesan.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Carte commentaires -->
+        <section class="card">
+            <h2>Laisser un commentaire</h2>
+
+            <form id="comment-form">
+                <label for="name">Votre nom</label>
+                <input type="text" id="name" name="name" placeholder="Ex : Léa">
+                <p class="hint">Minimum 2 caractères</p>
+
+                <label for="comment">Votre commentaire</label>
+                <textarea id="comment" name="comment" rows="4" placeholder="Votre avis sur la recette..."></textarea>
+                <p class="hint">Minimum 10 caractères</p>
+
+                <button type="submit" class="btn-publish">Publier</button>
+            </form>
+
+            <!-- Message d'erreur affiché sous le formulaire (rempli par JavaScript) -->
+            <p id="error-message" class="error-message"></p>
+
+            <h2>Commentaires</h2>
+
+            <!-- Liste des commentaires (remplie par JavaScript) -->
+            <div id="comments-list" class="comments-list"></div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <p>Devoir JavaScript — Frontend</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

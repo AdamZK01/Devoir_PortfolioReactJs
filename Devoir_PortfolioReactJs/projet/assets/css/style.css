@@ -1,0 +1,220 @@
+/* ==========================================================
+   Le Carnet Gourmand — Mise en forme graphique
+   ========================================================== */
+
+/* ---------- Base ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f6f7fb;
+    color: #111827;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+h1,
+h2 {
+    font-weight: bold;
+}
+
+/* ---------- Conteneur principal ---------- */
+
+.container {
+    box-sizing: content-box;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ---------- En-tête ---------- */
+
+.site-header {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 7px 0 14px;
+}
+
+.header-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-top: 2px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+.site-title {
+    margin: 0;
+    font-weight: 800;
+}
+
+.site-subtitle {
+    margin: 0;
+    color: #6b7280;
+    font-size: 0.9em;
+}
+
+/* ---------- Mise en page : 2 colonnes ---------- */
+
+.layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 18px;
+    margin-top: 22px;
+    margin-bottom: 22px;
+}
+
+/* ---------- Cartes principales ---------- */
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 16px;
+}
+
+.intro {
+    color: #6b7280;
+    margin-top: 0;
+}
+
+/* ---------- Zone recette ---------- */
+
+.recipe {
+    background-color: #fafafa;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+/* ---------- Formulaire ---------- */
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #111827;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.hint {
+    color: #6b7280;
+    font-size: 0.85em;
+    margin: 20px 0 25px;
+}
+
+/* ---------- Boutons ---------- */
+
+.btn-publish {
+    display: block;
+    width: 100%;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 12px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-delete {
+    margin-bottom: 2px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #dc2626;
+    font-weight: bold;
+    word-spacing: 6px;
+    cursor: pointer;
+}
+
+/* ---------- Message d'erreur ---------- */
+
+.error-message {
+    display: none;
+    margin: 12px 0 0;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.error-message.visible {
+    display: block;
+}
+
+/* ---------- Commentaires ---------- */
+
+.comments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comment {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.comment-author {
+    margin: 0 0 18px;
+    font-weight: bold;
+}
+
+.comment-text {
+    margin: 0 0 29px;
+    overflow-wrap: anywhere;
+}
+
+/* ---------- Pied de page ---------- */
+
+.site-footer {
+    border-top: 1px solid #e5e7eb;
+    padding: 32px 16px;
+    text-align: center;
+    color: #6b7280;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* ---------- Responsive : 1 colonne à partir de 900px ---------- */
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+}
